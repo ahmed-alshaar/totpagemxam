@@ -1,0 +1,434 @@
+<html lang="en">
+
+  <head>
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      window.FontAwesomeConfig = {
+        autoReplaceSvg: 'nest',
+      };
+    </script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet">
+    <style>
+      body
+      {
+        font-family: 'Inter', sans-serif;
+        background-color: #1a1b23;
+        color: #ffffff;
+      }
+
+      ::-webkit-scrollbar
+      {
+        display: none;
+      }
+
+      .bg-brand-gradient
+      {
+        background: linear-gradient(135deg, #8B5CF6 0%, #3B82F6 100%);
+      }
+
+      .text-brand
+      {
+        color: #8B5CF6;
+      }
+
+      .video-container
+      {
+        position: relative;
+        width: 100%;
+        padding-bottom: 56.25%;
+        background: #000;
+      }
+
+      .video-container iframe,
+      .video-container video
+      {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme:
+        {
+          extend:
+          {
+            colors:
+            {
+              dark:
+              {
+                DEFAULT: '#1a1b23',
+                surface: '#252631',
+                elevated: '#2d2e3b',
+                border: '#3a3b4a'
+              },
+              brand:
+              {
+                purple: '#8B5CF6',
+                blue: '#3B82F6',
+                green: '#10B981'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style data-grapesjs-styles="true">
+      #idh78
+      {
+        background-image: url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=2000&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+  </head>
+
+  <body class="bg-dark">
+    <header id="header"
+      class="fixed top-0 left-0 right-0 bg-dark/95 backdrop-blur-md border-b border-dark-border z-50">
+      <div class="px-4 py-3 flex items-center justify-between"><button
+          id="back-btn"
+          class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-dark-surface transition-colors"><i
+            class="fa-solid fa-arrow-left text-lg text-white"></i></button>
+        <div class="flex items-center gap-2"><button id="share-btn"
+            class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-dark-surface transition-colors"><i
+              class="fa-solid fa-share-nodes text-lg text-gray-300"></i></button><button
+            id="save-btn"
+            class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-dark-surface transition-colors"><i
+              class="fa-regular fa-bookmark text-lg text-gray-300"></i></button>
+        </div>
+      </div>
+    </header>
+    <main id="main-content" class="pt-[60px]">
+      <section id="video-section" class="bg-black">
+        <div class="video-container">
+          <div class="absolute inset-0 flex items-center justify-center"
+            id="idh78">
+            <div class="absolute inset-0 bg-black/40"></div><button
+              class="relative z-10 w-16 h-16 bg-white/25 backdrop-blur-md rounded-full flex items-center justify-center border-2 border-white/60 shadow-xl hover:bg-white/35 transition-all"><i
+                class="fa-solid fa-play text-white text-xl ml-1"></i></button>
+          </div>
+        </div>
+      </section>
+      <section id="video-details" class="px-4 py-5 bg-dark">
+        <div class="flex items-start gap-2 mb-3"><span
+            class="px-2.5 py-1 bg-brand-blue/20 border border-brand-blue/30 rounded-lg text-[10px] font-bold text-brand-blue uppercase tracking-wider">Beginner</span><span
+            class="px-2.5 py-1 bg-dark-surface border border-dark-border rounded-lg text-[10px] font-semibold text-gray-400 uppercase tracking-wider">VFX
+            Suite Pro</span></div>
+        <h1 class="text-2xl font-bold text-white mb-3 leading-tight">Complete
+          Getting Started Guide</h1>
+        <div class="flex items-center gap-4 mb-5 text-sm text-gray-400"><span
+            class="flex items-center gap-1.5"><i class="fa-regular fa-eye"></i>
+            45.2K views
+          </span><span class="flex items-center gap-1.5"><i
+              class="fa-regular fa-clock"></i>
+            24:15
+          </span><span class="flex items-center gap-1.5"><i
+              class="fa-regular fa-calendar"></i>
+            2 days ago
+          </span></div>
+        <div
+          class="bg-dark-surface border border-dark-border rounded-xl p-4 mb-5">
+          <div class="flex items-start gap-3">
+            <div class="flex-1">
+              <h3 class="text-sm font-bold text-white mb-0.5">Michael Chen</h3>
+              <p class="text-xs text-gray-400 mb-3">Senior VFX Artist • 127K
+                followers</p><button
+                class="w-full bg-brand-gradient rounded-lg py-2.5 text-sm font-semibold text-white hover:opacity-90 transition-opacity"><i
+                  class="fa-solid fa-plus mr-1.5"></i>Follow
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="description-section" class="px-4 pb-5">
+        <h2 class="text-sm font-bold text-white uppercase tracking-wider mb-3">
+          About this tutorial</h2>
+        <div class="bg-dark-surface border border-dark-border rounded-xl p-4">
+          <p class="text-sm text-gray-300 leading-relaxed mb-4">
+            Master the fundamentals of VFX Suite Pro with this comprehensive
+            tutorial covering all essential tools and workflows. Perfect for
+            beginners looking to start their journey in visual effects and
+            compositing.
+          </p>
+          <p class="text-sm text-gray-300 leading-relaxed mb-4">
+            In this tutorial, you'll learn how to navigate the interface, set up
+            your first project, work with layers and masks, apply basic effects,
+            and export your final composition.
+          </p>
+          <h3 class="text-sm font-bold text-white mb-2">What you'll learn:</h3>
+          <ul class="space-y-2 mb-4">
+            <li class="flex items-start gap-2 text-sm text-gray-300"><i
+                class="fa-solid fa-check text-brand-green mt-0.5"></i><span>Interface
+                navigation and workspace customization</span></li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><i
+                class="fa-solid fa-check text-brand-green mt-0.5"></i><span>Layer-based
+                compositing fundamentals</span></li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><i
+                class="fa-solid fa-check text-brand-green mt-0.5"></i><span>Working
+                with masks and blend modes</span></li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><i
+                class="fa-solid fa-check text-brand-green mt-0.5"></i><span>Applying
+                and animating effects</span></li>
+            <li class="flex items-start gap-2 text-sm text-gray-300"><i
+                class="fa-solid fa-check text-brand-green mt-0.5"></i><span>Export
+                settings and optimization</span></li>
+          </ul>
+        </div>
+      </section>
+      <section id="resources-section" class="px-4 pb-5">
+        <h2 class="text-sm font-bold text-white uppercase tracking-wider mb-3">
+          Resources &amp; Files</h2>
+        <div class="space-y-2"><a href="#"
+            class="flex items-center justify-between bg-dark-surface border border-dark-border rounded-xl p-4 hover:border-brand-purple/50 transition-colors">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-brand-purple/20 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-file-zipper text-brand-purple"></i></div>
+              <div>
+                <h3 class="text-sm font-semibold text-white">Project Files</h3>
+                <p class="text-xs text-gray-400">starter-pack.zip • 45 MB</p>
+              </div>
+            </div><i class="fa-solid fa-download text-gray-400"></i>
+          </a><a href="#"
+            class="flex items-center justify-between bg-dark-surface border border-dark-border rounded-xl p-4 hover:border-brand-purple/50 transition-colors">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-brand-blue/20 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-file-pdf text-brand-blue"></i></div>
+              <div>
+                <h3 class="text-sm font-semibold text-white">Cheat Sheet</h3>
+                <p class="text-xs text-gray-400">keyboard-shortcuts.pdf • 2 MB
+                </p>
+              </div>
+            </div><i class="fa-solid fa-download text-gray-400"></i>
+          </a><a href="#"
+            class="flex items-center justify-between bg-dark-surface border border-dark-border rounded-xl p-4 hover:border-brand-purple/50 transition-colors">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-orange-500/20 rounded-lg flex items-center justify-center">
+                <i class="fa-brands fa-github text-orange-400"></i></div>
+              <div>
+                <h3 class="text-sm font-semibold text-white">GitHub Repository
+                </h3>
+                <p class="text-xs text-gray-400">Code examples &amp; scripts</p>
+              </div>
+            </div><i
+              class="fa-solid fa-arrow-up-right-from-square text-gray-400"></i>
+          </a><a href="#"
+            class="flex items-center justify-between bg-dark-surface border border-dark-border rounded-xl p-4 hover:border-brand-purple/50 transition-colors">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 bg-brand-green/20 rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-book text-brand-green"></i></div>
+              <div>
+                <h3 class="text-sm font-semibold text-white">Documentation</h3>
+                <p class="text-xs text-gray-400">Official VFX Suite Pro docs</p>
+              </div>
+            </div><i
+              class="fa-solid fa-arrow-up-right-from-square text-gray-400"></i>
+          </a></div>
+      </section>
+      <section id="chapters-section" class="px-4 pb-5">
+        <h2 class="text-sm font-bold text-white uppercase tracking-wider mb-3">
+          Chapters</h2>
+        <div
+          class="bg-dark-surface border border-dark-border rounded-xl overflow-hidden">
+          <button
+            class="w-full flex items-center gap-3 p-4 border-b border-dark-border hover:bg-dark-elevated transition-colors text-left">
+            <div
+              class="w-8 h-8 bg-brand-purple/20 rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-xs font-bold text-brand-purple">01</span></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-0.5">Introduction
+                &amp; Interface Overview</h3>
+              <p class="text-xs text-gray-400">0:00 - 3:45</p>
+            </div><i class="fa-solid fa-play text-brand-purple text-xs"></i>
+          </button><button
+            class="w-full flex items-center gap-3 p-4 border-b border-dark-border hover:bg-dark-elevated transition-colors text-left">
+            <div
+              class="w-8 h-8 bg-dark-elevated rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-xs font-bold text-gray-400">02</span></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-0.5">Setting Up
+                Your First Project</h3>
+              <p class="text-xs text-gray-400">3:45 - 7:20</p>
+            </div>
+          </button><button
+            class="w-full flex items-center gap-3 p-4 border-b border-dark-border hover:bg-dark-elevated transition-colors text-left">
+            <div
+              class="w-8 h-8 bg-dark-elevated rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-xs font-bold text-gray-400">03</span></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-0.5">Working with
+                Layers</h3>
+              <p class="text-xs text-gray-400">7:20 - 12:15</p>
+            </div>
+          </button><button
+            class="w-full flex items-center gap-3 p-4 border-b border-dark-border hover:bg-dark-elevated transition-colors text-left">
+            <div
+              class="w-8 h-8 bg-dark-elevated rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-xs font-bold text-gray-400">04</span></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-0.5">Masks &amp;
+                Blend Modes</h3>
+              <p class="text-xs text-gray-400">12:15 - 17:30</p>
+            </div>
+          </button><button
+            class="w-full flex items-center gap-3 p-4 hover:bg-dark-elevated transition-colors text-left">
+            <div
+              class="w-8 h-8 bg-dark-elevated rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-xs font-bold text-gray-400">05</span></div>
+            <div class="flex-1 min-w-0">
+              <h3 class="text-sm font-semibold text-white mb-0.5">Exporting Your
+                Work</h3>
+              <p class="text-xs text-gray-400">17:30 - 24:15</p>
+            </div>
+          </button></div>
+      </section>
+      <section id="related-section" class="px-4 pb-28">
+        <h2 class="text-sm font-bold text-white uppercase tracking-wider mb-3">
+          Related Tutorials</h2>
+        <div class="space-y-3">
+          <article
+            class="bg-dark-surface border border-dark-border rounded-xl overflow-hidden flex gap-3">
+            <div class="w-32 h-24 flex-shrink-0 relative overflow-hidden"><img
+                src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&amp;w=2000&amp;auto=format&amp;fit=crop"
+                alt="Tutorial" class="w-full h-full object-cover">
+              <div
+                class="absolute bottom-1.5 right-1.5 bg-black/80 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] text-white font-semibold">
+                18:42
+              </div>
+            </div>
+            <div class="flex-1 py-3 pr-3 min-w-0">
+              <div class="flex items-center gap-1.5 mb-1.5"><span
+                  class="px-1.5 py-0.5 bg-orange-500/20 rounded text-[9px] font-bold text-orange-400 uppercase">Advanced</span>
+              </div>
+              <h3
+                class="text-sm font-bold text-white mb-1 line-clamp-2 leading-tight">
+                Advanced Compositing Techniques</h3>
+              <p class="text-xs text-gray-400">28.1K views</p>
+            </div>
+          </article>
+          <article
+            class="bg-dark-surface border border-dark-border rounded-xl overflow-hidden flex gap-3">
+            <div class="w-32 h-24 flex-shrink-0 relative overflow-hidden"><img
+                src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&amp;w=2000&amp;auto=format&amp;fit=crop"
+                alt="Tutorial" class="w-full h-full object-cover">
+              <div
+                class="absolute bottom-1.5 right-1.5 bg-black/80 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] text-white font-semibold">
+                32:18
+              </div>
+            </div>
+            <div class="flex-1 py-3 pr-3 min-w-0">
+              <div class="flex items-center gap-1.5 mb-1.5"><span
+                  class="px-1.5 py-0.5 bg-yellow-500/20 rounded text-[9px] font-bold text-yellow-400 uppercase">Intermediate</span>
+              </div>
+              <h3
+                class="text-sm font-bold text-white mb-1 line-clamp-2 leading-tight">
+                Color Grading Masterclass</h3>
+              <p class="text-xs text-gray-400">52.7K views</p>
+            </div>
+          </article>
+          <article
+            class="bg-dark-surface border border-dark-border rounded-xl overflow-hidden flex gap-3">
+            <div class="w-32 h-24 flex-shrink-0 relative overflow-hidden"><img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&amp;w=2000&amp;auto=format&amp;fit=crop"
+                alt="Tutorial" class="w-full h-full object-cover">
+              <div
+                class="absolute bottom-1.5 right-1.5 bg-black/80 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] text-white font-semibold">
+                15:29
+              </div>
+            </div>
+            <div class="flex-1 py-3 pr-3 min-w-0">
+              <div class="flex items-center gap-1.5 mb-1.5"><span
+                  class="px-1.5 py-0.5 bg-brand-blue/20 rounded text-[9px] font-bold text-brand-blue uppercase">Beginner</span>
+              </div>
+              <h3
+                class="text-sm font-bold text-white mb-1 line-clamp-2 leading-tight">
+                Motion Graphics Essentials</h3>
+              <p class="text-xs text-gray-400">67.3K views</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer id="footer"
+      class="fixed bottom-0 left-0 right-0 bg-dark-surface/95 backdrop-blur-md border-t border-dark-border z-50">
+      <div class="px-4 py-3"><button id="explore-more-btn"
+          class="w-full bg-brand-gradient rounded-xl py-3.5 text-base font-bold text-white hover:opacity-90 transition-opacity flex items-center justify-center gap-2"><i
+            class="fa-solid fa-compass"></i>
+          Explore More Tutorials
+        </button></div>
+    </footer>
+    <script>
+      window.addEventListener('load', function()
+      {
+        const saveBtn = document.getElementById('save-btn');
+        const shareBtn = document.getElementById('share-btn');
+        const backBtn = document.getElementById('back-btn');
+        const exploreBtn = document.getElementById('explore-more-btn');
+
+        let isSaved = false;
+
+        saveBtn.addEventListener('click', function()
+        {
+          isSaved = !isSaved;
+          const icon = this.querySelector('i');
+          if (isSaved)
+          {
+            icon.classList.remove('fa-regular');
+            icon.classList.add('fa-solid');
+            icon.style.color = '#8B5CF6';
+          }
+          else
+          {
+            icon.classList.remove('fa-solid');
+            icon.classList.add('fa-regular');
+            icon.style.color = '';
+          }
+        });
+
+        shareBtn.addEventListener('click', function()
+        {
+          this.style.transform = 'scale(0.9)';
+          setTimeout(() =>
+          {
+            this.style.transform = 'scale(1)';
+          }, 150);
+        });
+
+        backBtn.addEventListener('click', function()
+        {
+          this.style.transform = 'scale(0.9)';
+          setTimeout(() =>
+          {
+            this.style.transform = 'scale(1)';
+          }, 150);
+        });
+
+        exploreBtn.addEventListener('click', function()
+        {
+          this.style.transform = 'scale(0.98)';
+          setTimeout(() =>
+          {
+            this.style.transform = 'scale(1)';
+          }, 150);
+        });
+      });
+    </script>
+  </body>
+
+</html>
